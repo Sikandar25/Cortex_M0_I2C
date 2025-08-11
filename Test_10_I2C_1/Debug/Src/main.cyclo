@@ -1,0 +1,9 @@
+../Src/main.c:60:5:main	1
+../Src/main.c:75:6:I2C1_Init	1
+../Src/main.c:109:6:I2C1_ByteRead	10
+../Src/main.c:154:6:I2C1_BurstRead	13
+../Src/main.c:235:6:I2C1_BurstWrite	9
+../Src/main.c:271:6:adxl_Read_values	1
+../Src/main.c:275:6:adxl_Write_values	1
+../Src/main.c:281:6:adxl_read_address_values	1
+../Src/main.c:286:6:adxl_Init	1

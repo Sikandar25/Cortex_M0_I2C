@@ -1,0 +1,9 @@
+../Src/main.c:60:5:main	8	static
+../Src/main.c:75:6:I2C1_Init	8	static
+../Src/main.c:109:6:I2C1_ByteRead	16	static
+../Src/main.c:154:6:I2C1_BurstRead	24	static
+../Src/main.c:235:6:I2C1_BurstWrite	32	static
+../Src/main.c:271:6:adxl_Read_values	16	static
+../Src/main.c:275:6:adxl_Write_values	24	static
+../Src/main.c:281:6:adxl_read_address_values	16	static
+../Src/main.c:286:6:adxl_Init	8	static
